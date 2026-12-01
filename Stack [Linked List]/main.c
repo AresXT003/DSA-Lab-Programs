@@ -68,6 +68,10 @@ void Deletion(struct stack **head) {
 
 void Peek(struct stack *head) {
     struct stack *temp=head;
+    if (temp==NULL) {
+        printf("Stack is empty");
+        return;
+    }
     while (temp->next!=NULL) {
         temp=temp->next;
     }
